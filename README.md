@@ -16,7 +16,7 @@ I build end-to-end machine learning applications — from data cleaning and mode
 
 ### ✈️ Airline Passenger Satisfaction Prediction
 Predicts passenger satisfaction from 128K records using Gradient Boosting (**Accuracy 0.964, F1 0.958**), deployed as a live Streamlit app.
-- Code: https://github.com/Murali-krishna-srinivas/airline-satisfaction-app
+- Code: https://github.com/Murali-krishna-srinivas/Airline-satisfaction
 - Live app: https://mksrinivas-flight-satisfaction.streamlit.app/
 
 ## Experience
