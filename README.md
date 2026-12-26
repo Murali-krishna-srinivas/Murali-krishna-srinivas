@@ -27,3 +27,10 @@ Built a Siamese-based attention network for SAR image change detection, end to e
 ## Currently
 
 Open to entry-level **AI/ML Engineer / Machine Learning Engineer / Data Scientist** roles in Hyderabad, Bangalore, Pune, Chennai and remote across India.
+
+## More Projects
+
+- **Indian Residential Property Valuation** — House price prediction on 68k records, Voting Ensemble (R² 0.977, RMSE ₹6.158 lakhs, MAE ₹3.911 lakhs)
+- **PDF-based RAG Application** — Ask questions over PDFs using LangChain, FAISS embeddings and semantic search
+- **YouTube Comment Sentiment Analysis** — NLP sentiment classification of YouTube comments
+- **Insurance Claims Explainer Bot** — Generative AI bot explaining insurance claims in simple language
